@@ -2,7 +2,9 @@
 
 **The Fifteenth International Conference on Learning Representations (ICLR 2027)**
 
-Yuliang Li, Chu Zhou, Heng Guo, Boxin Shi, Imari Sato, Zhanyu Ma
+Yuliang Li, Chu Zhou, Heng Guo*, Boxin Shi, Imari Sato, Zhanyu Ma
+
+\* Corresponding author
 
 This is the official repository of PolarVLM.
 
